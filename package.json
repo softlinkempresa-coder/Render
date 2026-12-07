@@ -1,0 +1,10 @@
+{
+  "name": "Jobee",
+  "version": "1.0.0",
+  "description": "Minha aplicação Jobee no Render",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {}
+}
